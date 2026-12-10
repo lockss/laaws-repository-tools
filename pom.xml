@@ -110,33 +110,18 @@ POSSIBILITY OF SUCH DAMAGE.
       .metadata.warc journal file present triggers this immediately. A direct dependency
       declaration here is depth-0 and so always wins mediation regardless of solr-core's
       own declared version, without needing to exclude or modify solr-core's dependencies.
+
+      No <version> here: the parent's jackson-bom import manages them, keeping them in
+      step with jackson-databind. A hard-coded version would override the BOM.
     -->
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-core</artifactId>
-      <version>2.16.1</version>
     </dependency>
 
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-annotations</artifactId>
-      <version>2.16.1</version>
-    </dependency>
-
-    <!-- https://mvnrepository.com/artifact/org.junit.platform/junit-platform-console-standalone -->
-    <!-- FIXME: is this needed? -->
-    <dependency>
-      <groupId>org.junit.platform</groupId>
-      <artifactId>junit-platform-console-standalone</artifactId>
-      <version>1.2.0</version>
-      <scope>test</scope>
-    </dependency>
-
-    <dependency>
-      <groupId>com.ginsberg</groupId>
-      <artifactId>junit5-system-exit</artifactId>
-      <version>1.0.0</version>
-      <scope>test</scope>
     </dependency>
 
     <!-- For SolrArtifactIndexAdmin to be able to access ResourceLoader -->
