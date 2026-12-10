@@ -55,6 +55,8 @@ POSSIBILITY OF SUCH DAMAGE.
     <build.java.spring.repackageJar.skip>false</build.java.spring.repackageJar.skip>
     <build.java.spring.generateSwagger.skip>true</build.java.spring.generateSwagger.skip>
     <build.java.mainClass>org.lockss.laaws.rs.index.solr.SolrArtifactIndexAdmin</build.java.mainClass>
+    <!-- Needs lockss-legacy repository for lockss-plugins -->
+    <repository.enabled.lockss-legacy>true</repository.enabled.lockss-legacy>
   </properties>
 
   <dependencies>
